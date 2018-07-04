@@ -38,18 +38,25 @@ var { foo, bar } = { foo: "aaa", bar: "bbb" };
 变量的解构赋值
 
 变量的解构赋值用途很多。
+
 （1）交换变量的值
+
 （2）从函数返回多个值
 let a = () => {return {foo:1,bar:2}}
 let { foo, bar }  = a()
 
 foo // "aaa"
 bar // "bbb"
+
 （3）函数参数的定义 解构赋值可以方便地将一组参数与变量名对应起来。
+
 （4）提取JSON数据
+
 （5）函数参数的默认值
+
 （6）遍历Map结构
 任何部署了Iterator接口的对象，都可以用 for...of 循环遍历。
+
 （7）输入模块的指定方法
 加载模块时，往往需要指定输入那些方法。解构赋值使得输入语句非常清晰。
 const { SourceMapConsumer, SourceNode } = require("source-map");
